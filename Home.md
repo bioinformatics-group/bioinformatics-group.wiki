@@ -11,7 +11,7 @@ The following is the list of currently running projects:
 * TportHMM
   * Developped by Qing and Shiva
   * Hard to confirm that speer-server results are good, but can make a restrictive (must run as root) repo-in-repo with old stuff... working at updating codebase, but while newer version compiles, results are very different. I think the other stuff is ok, but need to confirm.
-  * [ ] [Code repo](https://github.com/shivashamloo/tcp-follow_up)
+  * [ ] [Code repo](https://github.com/shivashamloo/TportHMM)
   * [ ] [Singularity Image repo](https://github.com/bioinformatics-group/TportHMM-singularity)
   * [ ] Boutiques Descriptor repo
   * [ ] Zenodo Link
